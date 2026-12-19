@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="noindex,nofollow" name="robots"/><meta content="default-src 'none';style-src 'self';base-uri 'none';form-action 'none'" http-equiv="Content-Security-Policy"/><link href="preview.css" rel="stylesheet"/><title>Operations monitor · LRS</title></head><body><aside><a class="brand" href="index.html"><span class="mark">LR</span> LRS <small>ADMIN MANAGEMENT</small></a><div class="workspace">LRS  /  PREVIEW</div><nav><a class="" href="sales.html">Sales History</a><a class="" href="groups.html">Group Sales</a><a class="" href="index.html">Transaction ledger</a><a class="" href="pending.html">Pending reviews</a><a class="" href="exception.html">Exceptions</a><a class="" href="audit.html">Audit trail</a><a aria-current="page" class="" href="monitor.html">Operations monitor</a><a class="" href="rules.html">Commission rules</a></nav></aside><main><div class="topline"><span>READ ONLY · SAMPLE DATA</span><span>20 Dec 2026 · 03:10 PHT</span></div>
+<header>
+<div>
+<div class="eyebrow">SUPERVISOR VIEW</div>
+<h1>Operations monitor</h1>
+<p class="sub">See what needs review and who handled the latest decisions. Local demo data.</p>
+</div>
+<a class="text-link" href="index.html">Open sales ledger and totals</a>
+</header>
+<div class="metrics">
+<section class="metric">
+<div>Active agents</div>
+<strong>2</strong>
+<small>12 sales across all agents</small>
+</section>
+<section class="metric">
+<div>Pending staff review</div>
+<strong>3</strong>
+<a class="text-link" href="pending.html">Open pending reviews</a>
+</section>
+<section class="metric accent">
+<div>Supervisor exceptions</div>
+<strong>3</strong>
+<a class="text-link" href="exception.html">Open exception queue</a>
+</section>
+</div>
+<section class="panel">
+<h2>Agent activity</h2>
+<p class="sub">One row per agent. Each count is a sale record.</p>
+<div class="table-scroll">
+<table>
+<thead><tr><th>Agent account</th><th>Total sales</th><th>Pending</th><th>Approved</th><th>Rejected</th><th>Exceptions</th></tr></thead>
+<tbody>
+<tr>
+<th scope="row">agent_demo</th>
+<td>6</td><td>3</td><td>0</td><td>3</td><td>0</td>
+</tr>
+<tr>
+<th scope="row">agent_two</th>
+<td>6</td><td>0</td><td>3</td><td>0</td><td>3</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section class="panel">
+<div class="section-heading">
+<div><h2>Recent staff decisions</h2><p class="sub">Latest 10 decisions from the audit trail.</p></div>
+<a class="text-link" href="audit.html">Open audit trail</a>
+</div>
+<div class="table-scroll">
+<table>
+<thead><tr><th>When (Manila)</th><th>Reviewed by</th><th>Sale</th><th>Decision</th></tr></thead>
+<tbody>
+<tr>
+<td>Dec 20, 2026 03:10</td>
+<td>reviewer_demo</td>
+<td><a class="reference" href="demo-0012.html">DEMO-0012</a></td>
+<td>Pending → Exception</td>
+</tr>
+<tr>
+<td>Dec 20, 2026 03:10</td>
+<td>reviewer_demo</td>
+<td><a class="reference" href="demo-0011.html">DEMO-0011</a></td>
+<td>Pending → Rejected</td>
+</tr>
+<tr>
+<td>Dec 20, 2026 03:10</td>
+<td>reviewer_demo</td>
+<td><a class="reference" href="demo-0010.html">DEMO-0010</a></td>
+<td>Pending → Approved</td>
+</tr>
+<tr>
+<td>Dec 20, 2026 03:10</td>
+<td>reviewer_demo</td>
+<td><a class="reference" href="demo-0008.html">DEMO-0008</a></td>
+<td>Pending → Exception</td>
+</tr>
+<tr>
+<td>Dec 20, 2026 03:10</td>
+<td>reviewer_demo</td>
+<td><a class="reference" href="demo-0007.html">DEMO-0007</a></td>
+<td>Pending → Rejected</td>
+</tr>
+<tr>
+<td>Dec 20, 2026 03:10</td>
+<td>reviewer_demo</td>
+<td><a class="reference" href="demo-0006.html">DEMO-0006</a></td>
+<td>Pending → Approved</td>
+</tr>
+<tr>
+<td>Dec 20, 2026 03:10</td>
+<td>reviewer_demo</td>
+<td><a class="reference" href="demo-0004.html">DEMO-0004</a></td>
+<td>Pending → Exception</td>
+</tr>
+<tr>
+<td>Dec 20, 2026 03:10</td>
+<td>reviewer_demo</td>
+<td><a class="reference" href="demo-0003.html">DEMO-0003</a></td>
+<td>Pending → Rejected</td>
+</tr>
+<tr>
+<td>Dec 20, 2026 03:10</td>
+<td>reviewer_demo</td>
+<td><a class="reference" href="demo-0002.html">DEMO-0002</a></td>
+<td>Pending → Approved</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<footer>LRSync · Fictional data only · Updated 20 Dec 2026 · 03:10 PHT</footer></main></body></html>
